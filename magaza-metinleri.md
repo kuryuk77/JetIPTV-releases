@@ -26,13 +26,16 @@ FEATURES
 • Continue watching from where you left off
 • Favorites and fast search, including voice search
 • Subtitles: choose language, size and color, or download subtitles
+• Dolby and DTS audio support
 • Parental lock: hide categories behind a PIN
 • Control the TV from your phone by scanning a QR code
 • Advanced (showcase) or simple view
 • Available in English, Turkish, Arabic, German, Spanish, French, Italian and Portuguese
-• No ads, ever
+• No ads, no account, no data collection
 
 JetIPTV is free. If you like it, you can support development with an optional donation; donations do not unlock any features.
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 ---
 
@@ -55,13 +58,16 @@ JetIPTV, Android TV ve Google TV için tasarlanmış hızlı, sade ve reklamsız
 • Kaldığınız yerden izlemeye devam edin
 • Favoriler ve sesli arama dahil hızlı arama
 • Altyazı: dil, boyut ve renk seçimi, altyazı indirme
+• Dolby ve DTS ses desteği
 • Ebeveyn kilidi: kategorileri şifreyle gizleyin
 • QR kodu okutarak TV'yi telefondan kontrol edin
 • Gelişmiş (vitrinli) veya basit görünüm
 • Türkçe, İngilizce, Arapça, Almanca, İspanyolca, Fransızca, İtalyanca ve Portekizce dil desteği
-• Hiç reklam yok
+• Reklam yok, hesap yok, veri toplama yok
 
 JetIPTV ücretsizdir. Beğendiyseniz isteğe bağlı bir bağışla geliştirmeye destek olabilirsiniz; bağış hiçbir özelliği açmaz.
+
+Bu ürün TMDB API'sini kullanır ancak TMDB tarafından onaylanmamış veya sertifikalandırılmamıştır.
 
 ---
 
@@ -84,13 +90,16 @@ JetIPTV مشغل وسائط سريع وبسيط وخالٍ من الإعلانا
 • متابعة المشاهدة من حيث توقفت
 • المفضلة وبحث سريع يشمل البحث الصوتي
 • الترجمة: اختيار اللغة والحجم واللون، أو تنزيل الترجمات
+• دعم صوت Dolby وDTS
 • قفل الوالدين: إخفاء الفئات برمز PIN
 • التحكم في التلفاز من هاتفك عبر مسح رمز QR
 • عرض متقدم (واجهة عرض) أو عرض بسيط
 • متوفر بالعربية والإنجليزية والتركية والألمانية والإسبانية والفرنسية والإيطالية والبرتغالية
-• بدون إعلانات إطلاقًا
+• بدون إعلانات، بدون حساب، بدون جمع بيانات
 
 JetIPTV مجاني. إذا أعجبك، يمكنك دعم التطوير بتبرع اختياري؛ التبرعات لا تفتح أي ميزات.
+
+يستخدم هذا المنتج واجهة TMDB البرمجية، لكنه غير معتمد أو مصدَّق من TMDB.
 
 ---
 
@@ -113,13 +122,16 @@ FUNKTIONEN
 • Weiterschauen, wo du aufgehört hast
 • Favoriten und schnelle Suche, auch per Sprache
 • Untertitel: Sprache, Größe und Farbe wählen oder Untertitel herunterladen
+• Unterstützung für Dolby- und DTS-Ton
 • Kindersicherung: Kategorien per PIN ausblenden
 • Den Fernseher per QR-Code vom Handy aus steuern
 • Erweiterte (Showcase-) oder einfache Ansicht
 • Verfügbar auf Deutsch, Englisch, Türkisch, Arabisch, Spanisch, Französisch, Italienisch und Portugiesisch
-• Keine Werbung
+• Keine Werbung, kein Konto, keine Datenerfassung
 
 JetIPTV ist kostenlos. Wenn dir die App gefällt, kannst du die Entwicklung mit einer freiwilligen Spende unterstützen; Spenden schalten keine Funktionen frei.
+
+Dieses Produkt nutzt die TMDB-API, wird aber nicht von TMDB unterstützt oder zertifiziert.
 
 ---
 
@@ -142,13 +154,16 @@ FUNCIONES
 • Continúa viendo donde lo dejaste
 • Favoritos y búsqueda rápida, también por voz
 • Subtítulos: elige idioma, tamaño y color, o descarga subtítulos
+• Compatible con audio Dolby y DTS
 • Control parental: oculta categorías con un PIN
 • Controla la TV desde tu teléfono escaneando un código QR
 • Vista avanzada (escaparate) o vista sencilla
 • Disponible en español, inglés, turco, árabe, alemán, francés, italiano y portugués
-• Sin anuncios
+• Sin anuncios, sin cuenta, sin recopilación de datos
 
 JetIPTV es gratis. Si te gusta, puedes apoyar el desarrollo con una donación opcional; las donaciones no desbloquean ninguna función.
+
+Este producto usa la API de TMDB, pero no está respaldado ni certificado por TMDB.
 
 ---
 
@@ -171,13 +186,16 @@ FONCTIONNALITÉS
 • Reprenez la lecture là où vous l'avez laissée
 • Favoris et recherche rapide, y compris vocale
 • Sous-titres : choix de la langue, de la taille et de la couleur, ou téléchargement
+• Prise en charge du son Dolby et DTS
 • Contrôle parental : masquez des catégories avec un code PIN
 • Contrôlez la TV depuis votre téléphone en scannant un QR code
 • Vue avancée (vitrine) ou vue simple
 • Disponible en français, anglais, turc, arabe, allemand, espagnol, italien et portugais
-• Aucune publicité
+• Aucune publicité, aucun compte, aucune collecte de données
 
 JetIPTV est gratuit. S'il vous plaît, vous pouvez soutenir son développement par un don facultatif ; les dons ne débloquent aucune fonctionnalité.
+
+Ce produit utilise l'API TMDB mais n'est ni approuvé ni certifié par TMDB.
 
 ---
 
@@ -200,13 +218,16 @@ FUNZIONI
 • Riprendi la visione da dove l'hai lasciata
 • Preferiti e ricerca rapida, anche vocale
 • Sottotitoli: scegli lingua, dimensione e colore, oppure scaricali
+• Supporto audio Dolby e DTS
 • Controllo parentale: nascondi le categorie con un PIN
 • Controlla la TV dal telefono scansionando un codice QR
 • Vista avanzata (vetrina) o semplice
 • Disponibile in italiano, inglese, turco, arabo, tedesco, spagnolo, francese e portoghese
-• Nessuna pubblicità
+• Nessuna pubblicità, nessun account, nessuna raccolta di dati
 
 JetIPTV è gratuito. Se ti piace, puoi sostenere lo sviluppo con una donazione facoltativa; le donazioni non sbloccano alcuna funzione.
+
+Questo prodotto utilizza l'API TMDB ma non è approvato né certificato da TMDB.
 
 ---
 
@@ -229,10 +250,13 @@ RECURSOS
 • Continue assistindo de onde parou
 • Favoritos e busca rápida, inclusive por voz
 • Legendas: escolha idioma, tamanho e cor, ou baixe legendas
+• Suporte a áudio Dolby e DTS
 • Controle dos pais: oculte categorias com um PIN
 • Controle a TV pelo celular lendo um código QR
 • Visualização avançada (vitrine) ou simples
 • Disponível em português, inglês, turco, árabe, alemão, espanhol, francês e italiano
-• Sem anúncios
+• Sem anúncios, sem conta, sem coleta de dados
 
 O JetIPTV é gratuito. Se você gostar, pode apoiar o desenvolvimento com uma doação opcional; doações não liberam nenhum recurso.
+
+Este produto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB.
